@@ -4,9 +4,133 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
-<body>
-    
+<body class="bg-dark text-white">
+    <header>
+    <nav class="navbar navbar-expand-lg bg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img class="logo" src="img/logo trans.png" alt=""></a>
+    <h1 class="texto_logo" style="font-style: italic;font: 5%;">Horizon Games</h1 >
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        
+        
+      </ul>
+      <form class="d-flex" role="search" style="width: 30%; margin-right: 49%;">
+        <input class="form-control me-2" type="search" placeholder="Pesquisar" aria-label="Search" style=" border: 2.5px solid orange ;"/>
+        <button class="btn btn-obg-white text-bg-light p-3" type="submit"style=" border: 2.5px solid orange ;" >Pesquisar</button>
+      </form>
+    </div>
+  </div>
+<div class="d-grid gap-2 d-md-flex justify-content-md-end" style="margin-right: 1%;">
+  <button class="btn btn-light me-md-" type="button" style="margin-right: 1.5%; border: 2.5px solid orange;">LOGIN</button>
+  <button class="btn btn-light" type="button"style="margin-right: 1.5%; border: 2.5px solid orange;">ENTRAR</button>
+</div>
+</nav>
+</header>
+<div class="linha"></div>
+
+
+<main>
+
+<div id="carouselExampleIndicators" class="carousel slide" mx-auto  style="width: 700px; margin-left: 33.5%;;">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner" style="width: 500px; height: 520px;">
+    <div class="carousel-item active">
+      <img src="img/EA sports.jpg" class="d-block w-100" alt="..." >
+    </div>
+    <div class="carousel-item">
+      <img src="img/img_rockstar.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/ubisoft.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+</main>
+
+<article>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100">
+      <img src="img/gtaV.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Grand Theft Auto</h5>
+        <p class="card-text">GTA V é um jogo mais dinâmico e variado, com um mundo aberto grande e cheio de possibilidades. Um dos
+                destaques é a presença de três protagonistas, cada um com sua própria personalidade e história, o que
+                deixa a narrativa mais interessante. Além disso, o modo online aumenta muito a longevidade do jogo,
+                mantendo ele relevante até hoje.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Ultima atualizaçao 5 minutos atras</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="img/RD2.avif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Red Dead Redemption</h5>
+        <p class="card-text">Red Dead Redemption 2 é um jogo extremamente imersivo, com gráficos impressionantes e um nível de
+                detalhe muito alto. A história é profunda e emocional, acompanhando a jornada de Arthur Morgan de forma
+                marcante. O ritmo do jogo é mais lento e realista, o que pode não agradar a todos, mas torna a
+                experiência mais envolvente para quem gosta de narrativas bem construídas.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Ultima atualizaçao 5 minutos atras</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="img/gtaSa.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Grand Theft Auto: San Andreas</h5>
+        <p class="card-text">GTA San Andreas é um clássico que marcou época, principalmente pela liberdade que oferecia para os
+                jogadores. A história de CJ é muito lembrada, assim como a ambientação e as missões. Apesar dos gráficos
+                estarem ultrapassados, o jogo ainda é divertido e carrega um forte fator nostálgico, sendo considerado
+                um dos mais importantes da franquia</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Ultima atualizaçao 5 minutos atras</small>
+      </div>
+    </div>
+  </div>
+</div>
+</article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 </body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </html>
